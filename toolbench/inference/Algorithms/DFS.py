@@ -1,10 +1,10 @@
 import re
-from Tree.Tree import my_tree, tree_node
-from Prompts.ReAct_prompts import FORMAT_INSTRUCTIONS_SYSTEM_FUNCTION, FORMAT_INSTRUCTIONS_USER_FUNCTION
-from Prompts.Tree_search_prompts import DIVERSITY_PROMPT
-from Algorithms.base_search import base_search_method
+from ..Tree.Tree import my_tree, tree_node
+from ..Prompts.ReAct_prompts import FORMAT_INSTRUCTIONS_SYSTEM_FUNCTION, FORMAT_INSTRUCTIONS_USER_FUNCTION
+from ..Prompts.Tree_search_prompts import DIVERSITY_PROMPT
+from ..Algorithms.base_search import base_search_method
 from copy import deepcopy
-from LLM_rank.rank_candidate import sum_based_rankn, rank2_subfix
+from ..LLM_rank.rank_candidate import sum_based_rankn, rank2_subfix
 import json
 import random
 

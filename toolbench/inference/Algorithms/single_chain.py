@@ -1,7 +1,7 @@
 import re
-from Tree.Tree import my_tree, tree_node
-from Prompts.ReAct_prompts import FORMAT_INSTRUCTIONS_SYSTEM_FUNCTION, FORMAT_INSTRUCTIONS_USER_FUNCTION
-from Algorithms.base_search import base_search_method
+from ..Tree.Tree import my_tree, tree_node
+from ..Prompts.ReAct_prompts import FORMAT_INSTRUCTIONS_SYSTEM_FUNCTION, FORMAT_INSTRUCTIONS_USER_FUNCTION
+from ..Algorithms.base_search import base_search_method
 from copy import deepcopy
 
 class single_chain(base_search_method):

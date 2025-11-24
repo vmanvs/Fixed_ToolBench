@@ -2,9 +2,9 @@
 Evaluate the score of a query corresponding to different candidates
 '''
 
-from Prompts.rank_prompts import LLM_PAIRWISE_RANK_SUBFIX_SYSTEM_PROMPT, LLM_PAIRWISE_RANK_USER_PROMPT
+from ..Prompts.rank_prompts import LLM_PAIRWISE_RANK_SUBFIX_SYSTEM_PROMPT, LLM_PAIRWISE_RANK_USER_PROMPT
 import random
-from Tree.Tree import tree_node
+from ..Tree.Tree import tree_node
 
 
 def rank2symmetry(llm_interface, LLM_rank_args, cand1,cand2):

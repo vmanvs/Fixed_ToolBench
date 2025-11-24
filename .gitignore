@@ -8,3 +8,9 @@ run.bash
 
 *.pyc
 **/__pycache__
+eval_vibethinker_2.py
+eval_vibethinker.py
+eval_wlogs.py
+generate_predictions.py
+test_model_load_8b.py
+test_model_load.py
